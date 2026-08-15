@@ -76,7 +76,7 @@ const COMMITS: Commit[] = [
     date: "Jan 2025 - Present",
     title: "dev_runtime",
     detail:
-      "Frontend Developer Intern (remote) at Nixzoe Inc, Canada. Shipping production-grade React/Next.js applications, integrating third-party REST APIs, and debugging UI across deployment workflows.",
+      "Frontend Developer Intern (remote) at Nixzoe Inc, Canada. Shipping production-grade React/Next.js applications, integrating third-party REST APIs and debugging UI across deployment workflows.",
     status: "active",
   },
   {
@@ -92,7 +92,7 @@ const COMMITS: Commit[] = [
     date: "Sep 2023 - Nov 2023",
     title: "finance_runtime",
     detail:
-      "Intern at SMEC (Accra). Managed financial records, tax clearances, reconciled receipts, and ensured audit readiness.",
+      "Intern at SMEC (Accra). Managed financial records, tax clearances, reconciled receipts and ensured audit readiness.",
     status: "done",
   },
   {
@@ -420,9 +420,9 @@ export default function AboutClient() {
             appraisal" is everywhere in theory, but every existing tool was
             stuck in a 2009 UI. fragmented calculators, no unified flow, and
             zero plain-english explanations for non-technical users. if you
-            wanted NPV, IRR, MIRR, and break-even, you had to piece them
-            together manually. so i built an engine that compiles 9 key metrics
-            in a single click, and actually tells you what the numbers mean.
+            wanted NPV, IRR, MIRR and break-even, you had to piece them together
+            manually. so i built an engine that compiles 9 key metrics in a
+            single click and actually tells you what the numbers mean.
             <br />
             <br />
             i've worked across the full stack and can handle the backend when a

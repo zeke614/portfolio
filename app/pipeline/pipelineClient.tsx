@@ -236,7 +236,7 @@ export default function PipelineClient() {
             <span className="text-terminal-green">right now.</span>
           </h1>
           <p className="font-display text-fg-dim leading-relaxed max-w-xl">
-            a living file tree of my current focus, learning, and life goals. no
+            a living file tree of my current focus, learning and life goals. no
             extra, just what is currently going on in my world.
           </p>
         </motion.div>

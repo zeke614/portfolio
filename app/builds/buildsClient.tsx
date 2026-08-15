@@ -252,7 +252,7 @@ export default function BuildsClient() {
               <div className="flex flex-col gap-4 text-[15px] leading-relaxed bg-panel/90 p-3 -ml-3 rounded-sm backdrop-blur-sm shadow-[0_0_15px_var(--color-panel)] mb-8">
                 <p>
                   currency conversion isn't just about simple multiplication. it
-                  is about real-time data reliability, historical context, and
+                  is about real-time data reliability, historical context and
                   accessibility across borders.
                 </p>
                 <p>

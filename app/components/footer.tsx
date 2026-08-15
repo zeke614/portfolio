@@ -49,9 +49,9 @@ export default function Footer() {
           // timestamp of the most recent push
           const date = new Date(pushes[0].created_at);
 
-          // legacy string format: YYYY-MM-DD HH:MM:SS UTC
+          // legacy string format: YYYY-MM-DD HH:MM:SS GMT
           const formatted =
-            date.toISOString().replace("T", " ").substring(0, 19) + " UTC";
+            date.toISOString().replace("T", " ").substring(0, 19) + " GMT";
           setLastCommit(formatted);
         } else {
           setLastCommit("no_recent_commits");
