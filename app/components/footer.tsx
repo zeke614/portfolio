@@ -28,7 +28,6 @@ export default function Footer() {
 
   const [lastCommit, setLastCommit] = useState<string>("fetching_sys_data...");
 
-  // 2. Fetch the data on component mount
   useEffect(() => {
     async function fetchLastCommit() {
       try {
@@ -71,7 +70,6 @@ export default function Footer() {
         <div className="border-t border-fg/30 mt-1"></div>
 
         <div className="flex pt-6 sm:flex-row sm:items-center justify-between">
-          {/* Interactive Status & Copyright (Pure CSS, No State) */}
           <div className="group flex items-start sm:items-center gap-3 cursor-default select-none">
             <span className="relative flex h-1.5 w-1.5 mt-2 sm:mt-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-terminal-green opacity-75"></span>

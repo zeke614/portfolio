@@ -76,7 +76,7 @@ export default function BuildsClient() {
                 <p>
                   most financial tools treat investment appraisal as a simple
                   math problem. i built assay the way finance professionals
-                  actually think about evaluating a project—bridging strict
+                  actually think about evaluating a project: bridging strict
                   financial theory with practical decision support.
                 </p>
                 <p>
@@ -358,7 +358,7 @@ export default function BuildsClient() {
 
               <div className="mt-auto flex flex-wrap gap-4 pt-2">
                 <a
-                  href="https://exchangoio.vercel.app/"
+                  href="https://sedie.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 text-center border-2 border-fg bg-terminal-green px-5 py-3 font-display text-sm font-bold text-bg shadow-hard transition-all duration-200 ease-out hover:-translate-x-1 hover:-translate-y-1 hover:shadow-hard-lg active:translate-x-0 active:translate-y-0 active:shadow-none"
@@ -367,7 +367,7 @@ export default function BuildsClient() {
                   <LuArrowUpRight className="inline-block ml-1 size-4.5" />
                 </a>
                 <a
-                  href="https://github.com/zeke614/exchango"
+                  href="https://github.com/zeke614/sedie"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 text-center border-2 border-fg bg-panel px-5 py-3 font-display text-sm font-bold text-fg shadow-hard transition-all duration-200 ease-out hover:-translate-x-1 hover:-translate-y-1 hover:shadow-hard-lg hover:bg-line/10 active:translate-x-0 active:translate-y-0 active:shadow-none"

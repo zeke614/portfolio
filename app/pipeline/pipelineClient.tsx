@@ -123,7 +123,13 @@ const TREE: TreeNode[] = [
         name: "next-build.pending",
         status: "pending",
         detail:
-          "ship one more tool that solves a real-world problem before the year ends (won't build just anything for the sake of commits)",
+          "ship one more tool that solves a real-world problem before the year ends (not just anything for the sake of commits)",
+      },
+      {
+        name: "first-role.todo",
+        status: "todo",
+        detail:
+          "break through the saturated market and land a full-time entry-level role",
       },
       {
         name: "dev-rig-upgrade.pending",
@@ -144,10 +150,9 @@ const TREE: TreeNode[] = [
     tagClass: "text-fg",
     children: [
       {
-        name: "first-role.todo",
+        name: "open-source.todo",
         status: "todo",
-        detail:
-          "break through the saturated market and land a full-time entry-level role",
+        detail: "contribute to open source projects",
       },
       {
         name: "cold-email-reply.todo",
@@ -163,6 +168,11 @@ const TREE: TreeNode[] = [
         name: "global-tech-event.todo",
         status: "todo",
         detail: "attend a global tech event, in person",
+      },
+      {
+        name: "el-bernabeu.todo",
+        status: "todo",
+        detail: "watch real madrid live at the bernabeu",
       },
       {
         name: "live-life.todo",
