@@ -48,7 +48,6 @@ function useElapsed(dateStr: string) {
   return { days, hours, minutes, seconds };
 }
 
-// data
 type CommitStatus = "active" | "done" | "pending";
 
 type Commit = {
@@ -62,22 +61,31 @@ type Commit = {
 
 const COMMITS: Commit[] = [
   {
+    hash: "9f4e21a",
+    ref: "(HEAD -> main)",
+    date: "Dec 2026 - Present",
+    title: "national_service",
+    detail:
+      "National Service Personnel at Arch Holdings Ltd, Cantonments, Accra.",
+    status: "active",
+  },
+  {
+    hash: "8d3e7bc",
+    ref: "(remote-release)",
+    date: "Jan 2025 - Aug 2026",
+    title: "dev_runtime",
+    detail:
+      "Frontend Developer Intern (remote) at Nixzoe Inc, Canada. Shipped production-grade React/Next.js applications, integrated third-party REST APIs and debugged UI across deployment workflows.",
+    status: "done",
+  },
+  {
     hash: "a1b2c3d",
-    ref: "(planned)",
+    ref: "(milestone)",
     date: "expected Sep 2026",
     title: "sys_build_complete",
     detail:
-      "BSc. Business Administration (Management), KNUST. Expected First Class Honours.",
-    status: "pending",
-  },
-  {
-    hash: "9f4e21a",
-    ref: "(HEAD -> main)",
-    date: "Jan 2025 - Present",
-    title: "dev_runtime",
-    detail:
-      "Frontend Developer Intern (remote) at Nixzoe Inc, Canada. Shipping production-grade React/Next.js applications, integrating third-party REST APIs and debugging UI across deployment workflows.",
-    status: "active",
+      "BSc. Business Administration (Management), KNUST. First Class Honours.",
+    status: "done",
   },
   {
     hash: "7c2b9f1",
@@ -89,6 +97,7 @@ const COMMITS: Commit[] = [
   },
   {
     hash: "f8e7d6c",
+    ref: "(audit-ready)",
     date: "Sep 2023 - Nov 2023",
     title: "finance_runtime",
     detail:

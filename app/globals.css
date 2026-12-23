@@ -16,7 +16,7 @@
 
 /* Ledger — light, paper/ink */
 [data-theme="ledger"] {
-  --background: #f4f1e8;
+  --background: #ffffff;
   --panel: #ffffff;
   --foreground: #1a1d1a;
   --foreground-dim: #6b6a5f;

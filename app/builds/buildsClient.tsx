@@ -243,7 +243,7 @@ export default function BuildsClient() {
               </div>
 
               <h2 className="font-display text-[26px] font-bold mb-3 bg-panel inline-block max-w-fit pr-2">
-                exchango
+                sedie
               </h2>
               <p className="font-display text-lg font-medium leading-snug mb-4 bg-panel inline-block max-w-fit pr-2">
                 multilingual currency converter.
@@ -256,10 +256,10 @@ export default function BuildsClient() {
                   accessibility across borders.
                 </p>
                 <p>
-                  exchango tracks 150+ global currencies, providing live
-                  exchange rates alongside historical performance charts. it
-                  features seamless multi-language support and an interactive
-                  comparison engine.
+                  sedie tracks 150+ global currencies, providing live exchange
+                  rates alongside historical performance charts. it features
+                  seamless multi-language support and an interactive comparison
+                  engine.
                 </p>
                 <p>
                   designed to give users instant, accurate financial data
@@ -276,7 +276,7 @@ export default function BuildsClient() {
                   />
                 </div>
                 <div className="flex justify-between items-center px-1 pt-2 pb-1 font-display text-[11px] text-fg-dim tracking-wider">
-                  <span>fig 2 exchango_preview</span>
+                  <span>fig 2 sedie_preview</span>
                   <span>v1.2.4</span>
                 </div>
               </div>
